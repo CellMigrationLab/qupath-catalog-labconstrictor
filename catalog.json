@@ -7,7 +7,16 @@
       "description": "Run LabConstrictor applications from QuPath",
       "author": "Cell Migration Lab",
       "homepage": "https://github.com/CellMigrationLab/LabConstrictor-QuPath",
-      "releases": []
+      "releases": [
+        {
+          "name": "v0.1.0",
+          "main_url": "https://github.com/CellMigrationLab/LabConstrictor-QuPath/releases/download/v0.1.0/labconstrictor-qupath-v0.1.0.jar",
+          "version_range": {
+            "min": "v0.7.0",
+            "max": "v0.7"
+          }
+        }
+      ]
     }
   ]
 }
