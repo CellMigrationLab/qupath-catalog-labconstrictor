@@ -1,0 +1,22 @@
+{
+  "name": "Cell Migration Lab",
+  "description": "QuPath extensions developed by the Cell Migration Lab",
+  "extensions": [
+    {
+      "name": "LabConstrictor",
+      "description": "Run LabConstrictor applications from QuPath",
+      "author": "Cell Migration Lab",
+      "homepage": "https://github.com/CellMigrationLab/LabConstrictor-QuPath",
+      "releases": [
+        {
+          "name": "v0.1.0-alpha.7",
+          "main_url": "https://github.com/CellMigrationLab/LabConstrictor-QuPath/releases/download/v0.1.0-alpha.7/labconstrictor-qupath-v0.1.0-alpha.7.jar",
+          "version_range": {
+            "min": "v0.7.0",
+            "max": "v0.7.0"
+          }
+        }
+      ]
+    }
+  ]
+}
