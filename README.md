@@ -1,7 +1,7 @@
 # LabConstrictor catalog for QuPath
 
 An extension catalog for [QuPath](https://qupath.github.io) (v0.7.0 or later) that lets you install
-the [LabConstrictor extension](github.com/CellMigrationLab/LabConstrictor-QuPath) from inside
+the [LabConstrictor extension](https://github.com/CellMigrationLab/LabConstrictor-QuPath) from inside
 QuPath and get notified when updates come out.
 
 ## Installing LabConstrictor
