@@ -1,6 +1,6 @@
 {
-  "name": "Cell Migration Lab",
-  "description": "QuPath extensions developed by the Cell Migration Lab",
+  "name": " LabConstrictor catalog",
+  "description": "QuPath extensions for LabConstrictor",
   "extensions": [
     {
       "name": "LabConstrictor",
